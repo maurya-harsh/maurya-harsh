@@ -11,7 +11,7 @@
 
 - 📝 I regularly write articles on [https://www.linkedin.com/in/harsh-maurya-iitm/recent-activity/all/](https://www.linkedin.com/in/harsh-maurya-iitm/recent-activity/all/)
 
-- 💬 Ask me about **A 2nd Year B.Sc. in Statistics and Mathematics Student**
+- 💬 Ask me about **A 3rd Year B.Sc. in Statistics and Mathematics Student**
 
 - 📫 How to reach me **maurya31harsh@gmail.com**
 
